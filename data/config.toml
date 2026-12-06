@@ -1,0 +1,62 @@
+[orbit]
+earthMu = 3.986004418e14
+earthRadiusM = 6378137.0
+earthFlattening = 0.0033528106647474805
+earthRotationRadS = 7.292115e-5
+referenceHeightM = 300000.0
+inclinationDeg = 51.6
+raanDeg = 0.0
+dragCoefficient = 2.2
+areaM2 = 0.04
+
+[atmosphere]
+sampleSeconds = 300
+orbitSamples = 24
+minHeightM = 200000
+maxHeightM = 400000
+heightStepM = 5000
+
+[vehicle]
+maxThrustN = 0.00055
+specificImpulseS = 550.0
+standardGravityMS2 = 9.80665
+minimumThrottle = 0.1
+nominalPowerW = 50.0
+availablePowerW = 80.0
+powerCycleS = 5400
+warmupS = 600
+minOnS = 900
+cooldownS = 1200
+minOffS = 1800
+
+[mission]
+stepSeconds = 30
+mainDays = 30
+settlementDays = 7
+serviceHalfBandM = 1000.0
+terminalToleranceM = 10.0
+rq1TargetM = 0.0
+rq2TargetM = 950.0
+
+[control]
+periodicIntervalS = 43200
+periodicGain = 1.0
+lowerTriggerM = -500.0
+upperTriggerM = 300.0
+predictionS = 900
+settlementResponseS = 1200
+settlementDeadbandM = 1.0
+
+[study]
+massesKg = [25.0, 35.6, 50.0]
+powerFractions = [0.6, 0.8, 1.0]
+pilotMassKg = 35.6
+pilotPowerFraction = 0.8
+pilotWindow = "may2024Storm"
+
+[study.windows]
+solarMinimum = "2019-11-15"
+solarCycleRise = "2022-02-01"
+may2024Storm = "2024-05-01"
+oct2024Storm = "2024-10-10"
+cycleDeclineSample = "2025-09-01"

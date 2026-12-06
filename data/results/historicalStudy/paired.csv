@@ -1,0 +1,7 @@
+rq,firstPolicy,secondPolicy,blocks,firstOnlyQualified,secondOnlyQualified,bothQualified,neitherQualified,secondMinusFirstQualificationFraction
+RQ1,periodic,hysteresis,45,0,4,41,0,0.08888888888888889
+RQ1,periodic,predictiveHysteresis,45,0,4,41,0,0.08888888888888889
+RQ1,hysteresis,predictiveHysteresis,45,0,0,45,0,0.0
+RQ2,periodic,hysteresis,45,0,4,41,0,0.08888888888888889
+RQ2,periodic,predictiveHysteresis,45,0,4,41,0,0.08888888888888889
+RQ2,hysteresis,predictiveHysteresis,45,0,0,45,0,0.0
